@@ -1,0 +1,13 @@
+==Installation==
+#Download the production files of one of the supported themes (only [https://github.com/wet-boew/wet-boew-dist/tree/v4.0-dist WET theme], [https://github.com/wet-boew/themes-dist/tree/theme-gcwu-fegc GC Web Usability theme] and [https://github.com/wet-boew/themes-dist/tree/theme-gc-intranet GC Intranet theme] are currently supported).
+#Extract the theme zip file to your web root and rename the "themes-dist-xxxx" folder as follows:
+#* For WET Theme, "/dist-wet-boew"
+#* For GC Web Usability Theme, rename "dist" to "/dist-gcwu-fegc"
+#* For GC Intranet Theme, rename "dist" to "/dist-gcwu-fegc"
+#Download the Web Experience Toolkit SSI (wet-boew-ssi) variant from this repository and extract it to your web root.
+
+Once complete you should have the following folders in your web root:
+* demos-ssi
+* dist-xxxx (where xxxx is the WET theme name)
+* dist-ssi
+* Templates
