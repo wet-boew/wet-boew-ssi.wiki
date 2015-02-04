@@ -2,3 +2,6 @@
 *Web Experience Toolkit (wet-boew-dist) v4.0 - For more information on the core framework visit the [https://github.com/wet-boew/wet-boew/wki Web Experience Toolkit].
 *Web Experience Toolkit SSI Variant (wet-boew-ssi)
 *Apache Web Server 2.x
+
+==Installation==
+*Download one of the supported themes (only [https://github.com/wet-boew/wet-boew-dist/tree/v4.0-dist theme-base] and [https://github.com/wet-boew/themes-dist/tree/theme-gcwu-fegc theme-gcwu-fegc] are currently supported).
