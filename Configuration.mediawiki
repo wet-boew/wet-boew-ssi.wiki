@@ -22,7 +22,7 @@ Set in index.shtm files and shown on splash pages and in breadcrumbs.
 * '''Title link:''' sect-href-(lang) variable
 
 == Navigation and search ==
-Set in nav folders and shown in the template area of content pages
+Set in nav folders and shown in the template area of content pages.  Each section of the site can have its own navigation and search options.
 
 * '''Footer menu:''' nav/footer-(lang).shtm
 * '''Primary menu:''' nav/menu-(lang).shtm file (top level items only) and nav/ajax/sitemenu-(lang).html (complete menu with dropdowns)
@@ -30,7 +30,7 @@ Set in nav folders and shown in the template area of content pages
 * '''Secondary menu:''' nav/sec-(lang).shtm
 
 ==Page==
-Set in each page and shown in the content area of the page
+Set in each page and shown in the content area of the page.
 
 * '''Creator:''' pg-creator-(lang) variable
 * '''Date issued:''' pg-issued-(lang) variable
