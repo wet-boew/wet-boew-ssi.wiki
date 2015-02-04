@@ -1,2 +1,4 @@
-The SSI variant allows you to configure options for your site including breadcrumb, subsites, search options, navigation, footer, splash pages.
-
+==Configuration==
+Site configuration is done in two areas:
+* index.shtm files (titles, metadata, breadcrumbs, splash pages, location of nav folder)
+* nav folders (navigation, footer, search options)
