@@ -10,6 +10,17 @@ Set in index.shtm files and shown in the header of content pages
 * '''Title:''' site-title-(lang) variable
 * '''Title link:''' site-href-(lang) variable
 
+==Section==
+Set in index.shtm files and shown on splash pages and in breadcrumbs.
+
+* '''Creator:''' sect-creator-(lang) variable
+* '''Date issued:''' sect-modified variable
+* '''Date modified:''' sect-modified variable
+* '''Nav folder location: ''' sect-menu path variable (path to navigation and search options folder, see below)
+* '''Subject:''' sect-subject-(lang) variable
+* '''Title:''' sect-title-(lang) variable
+* '''Title link:''' sect-href-(lang) variable
+
 == Navigation and search ==
 Set in nav folders and shown in the template area of content pages
 
@@ -17,16 +28,6 @@ Set in nav folders and shown in the template area of content pages
 * '''Primary menu:''' nav/menu-(lang).shtm file (top level items only) and nav/ajax/sitemenu-(lang).html (complete menu with dropdowns)
 * '''Search form:''' nav/search-(lang).shtm
 * '''Secondary menu:''' nav/sec-(lang).shtm
-
-==Section==
-Set in index.shtm files and shown on splash pages and in breadcrumbs.
-
-* '''Creator:''' sect-creator-(lang) variable
-* '''Date issued:''' sect-modified variable
-* '''Date modified:''' sect-modified variable
-* '''Subject:''' sect-subject-(lang) variable
-* '''Title:''' sect-title-(lang) variable
-* '''Title link:''' sect-href-(lang) variable
 
 ==Page==
 Set in each page and shown in the content area of the page
