@@ -2,17 +2,17 @@ Site configuration is done in two areas:
 * index.shtm files (titles, metadata, breadcrumbs, splash pages, location of nav folder)
 * nav folders (navigation, footer, search options)
 
-==Where to set these options==
-=== Section Title ===
-* Shown on splash page and in breadcrumbs
-* Set in index.shtm file, site-title-(lang) variable
-=== Section Title Link ===
-* Shown on splash page and in breadcrumbs
-* Set in index.shtm file, site-href-(lang) variable
-=== Site Title ===
-* Shown in the header of content pages
-* Set in index.shtm file, site-title-(lang) variable
-=== Site Title Link ===
-* Shown in the header of content pages
-* Set in index.shtm file, site-href-(lang) variable
+==Section==
+Set in index.shtm files and shown on splash pages and in breadcrumbs.
+* Title: sect-title-(lang) variable
+* Title link: sect-href-(lang) variable
+* Date modified: sect-modified variable
+* Date issued: sect-modified variable
+* Creator: sect-creator-(lang) variable
+* Subject: sect-subject-(lang) variable
+
+=== Site===
+Set in index.shtm files and shown in the header of content pages
+* Title: site-title-(lang) variable
+* Title link: site-href-(lang) variable
 
