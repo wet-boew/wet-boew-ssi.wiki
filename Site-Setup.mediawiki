@@ -1,0 +1,2 @@
+The SSI variant allows you to configure options for your site including breadcrumb, subsites, search options, navigation, footer, splash pages.
+
