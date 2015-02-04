@@ -1,6 +1,8 @@
-Site configuration is done in two areas:
-* index.shtm files (titles, metadata, breadcrumbs, splash pages, location of nav folder)
-* nav folders (navigation, footer, search options)
+== Introduction ==
+Site configuration is done in three areas:
+* index.shtm files (site and section options)
+* nav folders (navigation and search options)
+* content pages (page options)
 
 == Site==
 Set in index.shtm files and shown in the header of content pages
