@@ -1,4 +1,4 @@
 ==Table of Contents==
+* [[Configuration]]
 * [[Requirements]]
 * [[Installation]]
-* [[Site Setup]]
