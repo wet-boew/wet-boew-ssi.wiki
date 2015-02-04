@@ -1,4 +1,3 @@
-==Configuration==
 Site configuration is done in two areas:
 * index.shtm files (titles, metadata, breadcrumbs, splash pages, location of nav folder)
 * nav folders (navigation, footer, search options)
