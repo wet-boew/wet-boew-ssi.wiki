@@ -4,6 +4,13 @@ Site configuration is done in three areas:
 * nav folders (navigation and search options)
 * content pages (page options)
 
+index.shtm files are hierarchical and processed top to bottom based on the URL.   For example, for the URL: http://example.org/foo/bar/page.htm, the following index.shtm files will be loaded in this order:
+# http://example.org/index.shtm
+# http://example.org/foo/index.shtm
+# http://example.org/foo/bar/index.shtm
+
+When the same variable is defined in more than one of the processed index.shtm, the last value loaded in the chain is taken as the actual value.
+
 == Site==
 Set in index.shtm files and shown in the header of content pages.  Applies to entire site.
 
