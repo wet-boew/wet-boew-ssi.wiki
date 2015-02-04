@@ -22,7 +22,7 @@ Set in index.shtm files and shown on splash pages and in breadcrumbs.   Applies 
 * '''Title link:''' sect-href-(lang) variable
 
 == Navigation and search ==
-Set in nav folders and shown in the template area of content pages.  Applies depending on where it is set in the section (see above).
+Set in nav folders and shown in the template area of content pages.  Applies to all pages within a section (see above).
 
 * '''Footer menu:''' nav/footer-(lang).shtm
 * '''Primary menu:''' nav/menu-(lang).shtm file (top level items only) and nav/ajax/sitemenu-(lang).html (complete menu with dropdowns)
