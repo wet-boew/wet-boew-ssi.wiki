@@ -39,7 +39,7 @@ Set in nav folders and shown in the template area of content pages.  Applies to 
 * '''Secondary menu:''' nav/sec-(lang).shtm
 
 ==Page==
-Set in each page and shown in the content area of the page.   Applies to single content page only.
+Set in each page and shown in the content area of the page.   Applies to a single content page only.
 
 * '''Creator:''' pg-creator-(lang) variable
 * '''Date issued:''' pg-issued-(lang) variable
