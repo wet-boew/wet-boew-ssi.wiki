@@ -4,4 +4,4 @@
 *Apache Web Server 2.x
 
 ==Installation==
-*Download one of the supported themes (only [https://github.com/wet-boew/wet-boew-dist/tree/v4.0-dist theme-base] and [https://github.com/wet-boew/themes-dist/tree/theme-gcwu-fegc theme-gcwu-fegc] are currently supported).
+*Download one of the supported themes (only [https://github.com/wet-boew/wet-boew-dist/tree/v4.0-dist WET theme], [https://github.com/wet-boew/themes-dist/tree/theme-gcwu-fegc GC Web Usability theme] and [https://github.com/wet-boew/themes-dist/tree/theme-gc-intranet GC Intranet theme] are currently supported).
