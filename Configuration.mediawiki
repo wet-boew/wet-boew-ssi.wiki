@@ -8,7 +8,7 @@ Set in index.shtm files and shown in the header of content pages
 * '''Title:''' site-title-(lang) variable
 * '''Title link:''' site-href-(lang) variable
 
-=== Navigation and search ==
+== Navigation and search ==
 Set in nav folders and shown in the template area of content pages
 
 * '''Footer menu:''' nav/footer-(lang).shtm
@@ -27,7 +27,7 @@ Set in index.shtm files and shown on splash pages and in breadcrumbs.
 * '''Title link:''' sect-href-(lang) variable
 
 ==Page==
-Set in each page and show in the content area of the page
+Set in each page and shown in the content area of the page
 
 * '''Creator:''' pg-creator-(lang) variable
 * '''Date issued:''' pg-issued-(lang) variable
