@@ -2,6 +2,20 @@ Site configuration is done in two areas:
 * index.shtm files (titles, metadata, breadcrumbs, splash pages, location of nav folder)
 * nav folders (navigation, footer, search options)
 
+== Site==
+Set in index.shtm files and shown in the header of content pages
+
+* '''Title:''' site-title-(lang) variable
+* '''Title link:''' site-href-(lang) variable
+
+=== Navigation and search ==
+Set in nav folders and shown in the template area of content pages
+
+* '''Footer menu:''' nav/footer-(lang).shtm
+* '''Primary menu:''' nav/menu-(lang).shtm file (top level items only) and nav/ajax/sitemenu-(lang).html (complete menu with dropdowns)
+* '''Search form:''' nav/search-(lang).shtm
+* '''Secondary menu:''' nav/sec-(lang).shtm
+
 ==Section==
 Set in index.shtm files and shown on splash pages and in breadcrumbs.
 
@@ -12,18 +26,13 @@ Set in index.shtm files and shown on splash pages and in breadcrumbs.
 * '''Title:''' sect-title-(lang) variable
 * '''Title link:''' sect-href-(lang) variable
 
-=== Site===
-Set in index.shtm files and shown in the header of content pages
+==Page==
+Set in each page and show in the content area of the page
 
-* '''Title:''' site-title-(lang) variable
-* '''Title link:''' site-href-(lang) variable
-
-=== Navigation and search ===
-Set in nav folders and shown in the template area of content pages
-
-* '''Footer menu:''' nav/footer-(lang).shtm
-* '''Primary menu:''' nav/menu-(lang).shtm file (top level items only) and nav/ajax/sitemenu-(lang).html (complete menu with dropdowns)
-* '''Search form:''' nav/search-(lang).shtm
-* '''Secondary menu:''' nav/sec-(lang).shtm
-
-
+* '''Creator:''' pg-creator-(lang) variable
+* '''Date issued:''' pg-issued-(lang) variable
+* '''Date modified:''' pg-modified-(lang) variable
+* '''Language:''' pg-lang1 variable
+* '''Secondary navigation:''' pg-sec variable (optional, path to an HTML location)
+* '''Subject:''' pg-subject-(lang) variable
+* '''Title:''' pg-title-(lang) variable
