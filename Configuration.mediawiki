@@ -1,6 +1,6 @@
 == Introduction ==
 Site configuration is done in three areas:
-* index.shtm files ([#Site] and section options)
+* index.shtm files ([[#Site|site]] and section options)
 * nav folders (navigation and search options)
 * content pages (page options)
 
